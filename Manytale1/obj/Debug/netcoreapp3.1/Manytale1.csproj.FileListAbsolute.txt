@@ -1,0 +1,52 @@
+C:\Users\vladi\source\repos\Manytale1\Manytale1\obj\Debug\netcoreapp3.1\Manytale1.csproj.AssemblyReference.cache
+C:\Users\vladi\source\repos\Manytale1\Manytale1\obj\Debug\netcoreapp3.1\Manytale1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vladi\source\repos\Manytale1\Manytale1\obj\Debug\netcoreapp3.1\Manytale1.AssemblyInfoInputs.cache
+C:\Users\vladi\source\repos\Manytale1\Manytale1\obj\Debug\netcoreapp3.1\Manytale1.AssemblyInfo.cs
+C:\Users\vladi\source\repos\Manytale1\Manytale1\obj\Debug\netcoreapp3.1\Manytale1.csproj.CoreCompileInputs.cache
+C:\Users\vladi\source\repos\Manytale1\Manytale1\bin\Debug\netcoreapp3.1\Content\monospace.xnb
+C:\Users\vladi\source\repos\Manytale1\Manytale1\bin\Debug\netcoreapp3.1\Content\SchprotnyaFont.xnb
+C:\Users\vladi\source\repos\Manytale1\Manytale1\bin\Debug\netcoreapp3.1\Manytale1.exe
+C:\Users\vladi\source\repos\Manytale1\Manytale1\bin\Debug\netcoreapp3.1\Manytale1.deps.json
+C:\Users\vladi\source\repos\Manytale1\Manytale1\bin\Debug\netcoreapp3.1\Manytale1.runtimeconfig.json
+C:\Users\vladi\source\repos\Manytale1\Manytale1\bin\Debug\netcoreapp3.1\Manytale1.runtimeconfig.dev.json
+C:\Users\vladi\source\repos\Manytale1\Manytale1\bin\Debug\netcoreapp3.1\Manytale1.dll
+C:\Users\vladi\source\repos\Manytale1\Manytale1\bin\Debug\netcoreapp3.1\Manytale1.pdb
+C:\Users\vladi\source\repos\Manytale1\Manytale1\bin\Debug\netcoreapp3.1\MonoGame.Framework.dll
+C:\Users\vladi\source\repos\Manytale1\Manytale1\bin\Debug\netcoreapp3.1\runtimes\linux-x64\native\libSDL2-2.0.so.0
+C:\Users\vladi\source\repos\Manytale1\Manytale1\bin\Debug\netcoreapp3.1\runtimes\linux-x64\native\libopenal.so.1
+C:\Users\vladi\source\repos\Manytale1\Manytale1\bin\Debug\netcoreapp3.1\runtimes\osx\native\libSDL2-2.0.0.dylib
+C:\Users\vladi\source\repos\Manytale1\Manytale1\bin\Debug\netcoreapp3.1\runtimes\osx\native\libopenal.1.dylib
+C:\Users\vladi\source\repos\Manytale1\Manytale1\bin\Debug\netcoreapp3.1\runtimes\win-x64\native\SDL2.dll
+C:\Users\vladi\source\repos\Manytale1\Manytale1\bin\Debug\netcoreapp3.1\runtimes\win-x64\native\soft_oal.dll
+C:\Users\vladi\source\repos\Manytale1\Manytale1\bin\Debug\netcoreapp3.1\runtimes\win-x86\native\SDL2.dll
+C:\Users\vladi\source\repos\Manytale1\Manytale1\bin\Debug\netcoreapp3.1\runtimes\win-x86\native\soft_oal.dll
+C:\Users\vladi\source\repos\Manytale1\Manytale1\obj\Debug\netcoreapp3.1\Manytale1.csproj.CopyComplete
+C:\Users\vladi\source\repos\Manytale1\Manytale1\obj\Debug\netcoreapp3.1\Manytale1.dll
+C:\Users\vladi\source\repos\Manytale1\Manytale1\obj\Debug\netcoreapp3.1\Manytale1.pdb
+C:\Users\vladi\source\repos\Manytale1\Manytale1\obj\Debug\netcoreapp3.1\Manytale1.genruntimeconfig.cache
+C:\Users\vladi\source\repos\isometric map\Manytale1\bin\Debug\netcoreapp3.1\Content\monospace.xnb
+C:\Users\vladi\source\repos\isometric map\Manytale1\bin\Debug\netcoreapp3.1\Content\SchprotnyaFont.xnb
+C:\Users\vladi\source\repos\isometric map\Manytale1\bin\Debug\netcoreapp3.1\Manytale1.exe
+C:\Users\vladi\source\repos\isometric map\Manytale1\bin\Debug\netcoreapp3.1\Manytale1.deps.json
+C:\Users\vladi\source\repos\isometric map\Manytale1\bin\Debug\netcoreapp3.1\Manytale1.runtimeconfig.json
+C:\Users\vladi\source\repos\isometric map\Manytale1\bin\Debug\netcoreapp3.1\Manytale1.runtimeconfig.dev.json
+C:\Users\vladi\source\repos\isometric map\Manytale1\bin\Debug\netcoreapp3.1\Manytale1.dll
+C:\Users\vladi\source\repos\isometric map\Manytale1\bin\Debug\netcoreapp3.1\Manytale1.pdb
+C:\Users\vladi\source\repos\isometric map\Manytale1\bin\Debug\netcoreapp3.1\MonoGame.Framework.dll
+C:\Users\vladi\source\repos\isometric map\Manytale1\bin\Debug\netcoreapp3.1\runtimes\linux-x64\native\libSDL2-2.0.so.0
+C:\Users\vladi\source\repos\isometric map\Manytale1\bin\Debug\netcoreapp3.1\runtimes\linux-x64\native\libopenal.so.1
+C:\Users\vladi\source\repos\isometric map\Manytale1\bin\Debug\netcoreapp3.1\runtimes\osx\native\libSDL2-2.0.0.dylib
+C:\Users\vladi\source\repos\isometric map\Manytale1\bin\Debug\netcoreapp3.1\runtimes\osx\native\libopenal.1.dylib
+C:\Users\vladi\source\repos\isometric map\Manytale1\bin\Debug\netcoreapp3.1\runtimes\win-x64\native\SDL2.dll
+C:\Users\vladi\source\repos\isometric map\Manytale1\bin\Debug\netcoreapp3.1\runtimes\win-x64\native\soft_oal.dll
+C:\Users\vladi\source\repos\isometric map\Manytale1\bin\Debug\netcoreapp3.1\runtimes\win-x86\native\SDL2.dll
+C:\Users\vladi\source\repos\isometric map\Manytale1\bin\Debug\netcoreapp3.1\runtimes\win-x86\native\soft_oal.dll
+C:\Users\vladi\source\repos\isometric map\Manytale1\obj\Debug\netcoreapp3.1\Manytale1.csproj.AssemblyReference.cache
+C:\Users\vladi\source\repos\isometric map\Manytale1\obj\Debug\netcoreapp3.1\Manytale1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vladi\source\repos\isometric map\Manytale1\obj\Debug\netcoreapp3.1\Manytale1.AssemblyInfoInputs.cache
+C:\Users\vladi\source\repos\isometric map\Manytale1\obj\Debug\netcoreapp3.1\Manytale1.AssemblyInfo.cs
+C:\Users\vladi\source\repos\isometric map\Manytale1\obj\Debug\netcoreapp3.1\Manytale1.csproj.CoreCompileInputs.cache
+C:\Users\vladi\source\repos\isometric map\Manytale1\obj\Debug\netcoreapp3.1\Manytale1.dll
+C:\Users\vladi\source\repos\isometric map\Manytale1\obj\Debug\netcoreapp3.1\Manytale1.pdb
+C:\Users\vladi\source\repos\isometric map\Manytale1\obj\Debug\netcoreapp3.1\Manytale1.genruntimeconfig.cache
+C:\Users\vladi\source\repos\isometric map\Manytale1\obj\Debug\netcoreapp3.1\Manytale1.csproj.CopyComplete
